@@ -151,6 +151,7 @@ Organize sessions, inspect runs, and understand usage or availability.
 <!-- catalog:operations -->
 | Resource | When to use it | Access / scope | Verified |
 |---|---|---|---|
+| <a id="resource-alook"></a>[**Alook**](https://alook.ai/) · Desktop & Web | Collaborate with teammates and local coding agents (Claude Code, Codex, OpenCode, Cursor CLI) in shared chat channels with zero per-seat fees | Free / Open Source (Apache-2.0) | 2026-12-29 |
 | <a id="resource-delta"></a>[**Delta (Zed)**](https://delta.dev/) · Desktop | Run agent threads and review their changes in a multiplayer workspace that keeps conversation and code history connected; works with existing Git repositories | Free during public beta; paid plans planned; model costs separate | 2026-09-20 |
 | <a id="resource-duckweed"></a>[**Duckweed**](https://github.com/MusicMaster4/Duckweed) · Desktop | Run coding agents, shells, Git diffs and sessions in a local cross-platform workspace | Source-available; see license; model/provider costs separate | [2026-09-18](docs/lifecycle-review-2026-09-18.md#resource-duckweed) |
 | <a id="resource-llm-log"></a>[**llm.log**](https://github.com/lanesket/llm.log) | Inspect model costs, tokens and request traces through a local proxy | MIT; model/provider costs separate | [2026-09-18](docs/lifecycle-review-2026-09-18.md#resource-llm-log) |
